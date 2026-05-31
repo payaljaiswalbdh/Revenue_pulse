@@ -100,5 +100,4 @@ RevenuePulse fixes all of this with automation and a clean dashboard!
 * Twilio account (free trial works!)
 * Gmail account for Nodemailer
 
-#
 
